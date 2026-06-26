@@ -1,0 +1,43 @@
+#
+# Generated backup file, do not edit.
+#
+# Originally at: /hd0a/TEMP/backup.071233
+# 2026-06-25  21:06:42
+#
+>>SYSTEM_ID:
+460-800705
+
+>>PRODUCTS_ID:
+RobotWare Version: 6.16.03.00
+FlexPendantSxTPU4Software Version: 1.4.0 
+
+  Spanish
+  613-1 Collision Detection
+  841-1 EtherNet/IP Scanner/Adapter
+  RobotWare Base
+  Axis Calibration
+  Pendelum Calibration
+  Motor Commutation
+  Service Info System
+  Drive System IRB 460/640/660/760/4600/66xx/6700
+  IRB 460-110/2.4
+  FlexPendant SxTPU4 Software
+
+>>HOME:
+All public files and directories
+
+>>SYSPAR:
+SYS.cfg
+PROC.cfg
+MMC.cfg
+EIO.cfg
+SIO.cfg
+MOC.cfg
+
+
+>>TASK1: (T_ROB1,NewProgramName,)
+SYSMOD/user.sys @ 
+PROGMOD/MainModule.mod @ 
+
+
+>>EOF:
